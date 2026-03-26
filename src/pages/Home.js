@@ -163,11 +163,18 @@ function Home() {
           <p className="text-xl mb-8 max-w-2xl mx-auto">
             Book your appointment today and give your vehicle the care it deserves
           </p>
-          <Link to="/booking">
-            <button className="btn-secondary text-base sm:text-lg px-10 py-4 w-full sm:w-auto">
-              Call Now: +233 24 387 7058
-            </button>
-          </Link>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link to="/booking">
+              <button className="btn-secondary text-base sm:text-lg px-10 py-4 w-full sm:w-auto">
+                Call Now: +233 24 387 7058
+              </button>
+            </Link>
+            <Link to="/gallery">
+              <button className="btn-primary text-base sm:text-lg px-10 py-4 w-full sm:w-auto">
+                View Gallery
+              </button>
+            </Link>
+          </div>
         </div>
       </section>
     </div>

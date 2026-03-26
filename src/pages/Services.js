@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import beforeImage from '../assets/before.png';
 import afterImage from '../assets/after.png';
 import mazdaD from '../assets/mazdaD.jpeg';
@@ -225,7 +226,7 @@ function Services() {
             Before & After Gallery
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-            {/* Before & After Comparison 1 */}
+            {/* Before & After Comparison 1 Exterior */}
             <div className="bg-white/90 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden border border-gray-200/50">
               <div className="p-6">
                 <h3 className="text-xl font-bold text-gray-800 mb-4 text-center">Exterior Detail Transformation</h3>
@@ -285,7 +286,7 @@ function Services() {
 
             
 
-            {/* Before & After Comparison 2 */}
+            {/* Before & After Comparison Interior */}
             <div className="bg-white/90 backdrop-blur-sm rounded-xl shadow-lg overflow-hidden border border-gray-200/50">
               <div className="p-6">
                 <h3 className="text-xl font-bold text-gray-800 mb-4 text-center">Interior Deep Clean</h3>
@@ -357,11 +358,18 @@ function Services() {
           <p className="text-xl mb-8 max-w-2xl mx-auto">
             Call us now to schedule your appointment
           </p>
-          <a href="tel:+233243877058">
-            <button className="btn-secondary text-base sm:text-lg px-10 py-4 w-full sm:w-auto">
-              Call Now: +233 24 387 7058
-            </button>
-          </a>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="tel:+233243877058">
+              <button className="btn-secondary text-base sm:text-lg px-10 py-4 w-full sm:w-auto">
+                Call Now: +233 24 387 7058
+              </button>
+            </a>
+            <Link to="/gallery">
+              <button className="btn-primary text-base sm:text-lg px-10 py-4 w-full sm:w-auto">
+                View Gallery
+              </button>
+            </Link>
+          </div>
         </div>
       </section>
     </div>

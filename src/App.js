@@ -5,6 +5,7 @@ import Services from './pages/Services';
 import Booking from './pages/Booking';
 import About from './pages/About';
 import Contact from './pages/Contact';
+import Gallery from './pages/Gallery';
 import logo from './assets/rimax_logo.svg';
 
 function App() {
@@ -30,6 +31,7 @@ function App() {
             <div className="hidden md:flex space-x-8">
               <Link to="/" onClick={closeMenu} className="text-gray-700 hover:text-ocean-blue transition-colors font-medium">Home</Link>
               <Link to="/services" onClick={closeMenu} className="text-gray-700 hover:text-ocean-blue transition-colors font-medium">Services</Link>
+              <Link to="/gallery" onClick={closeMenu} className="text-gray-700 hover:text-ocean-blue transition-colors font-medium">Gallery</Link>
               <Link to="/about" onClick={closeMenu} className="text-gray-700 hover:text-ocean-blue transition-colors font-medium">About</Link>
               <Link to="/contact" onClick={closeMenu} className="text-gray-700 hover:text-ocean-blue transition-colors font-medium">Contact</Link>
             </div>
@@ -60,6 +62,7 @@ function App() {
             <div className="container-custom py-4 space-y-3">
               <Link to="/" onClick={closeMenu} className="block text-gray-700 hover:text-ocean-blue transition-colors font-medium">Home</Link>
               <Link to="/services" onClick={closeMenu} className="block text-gray-700 hover:text-ocean-blue transition-colors font-medium">Services</Link>
+              <Link to="/gallery" onClick={closeMenu} className="block text-gray-700 hover:text-ocean-blue transition-colors font-medium">Gallery</Link>
               <Link to="/about" onClick={closeMenu} className="block text-gray-700 hover:text-ocean-blue transition-colors font-medium">About</Link>
               <Link to="/contact" onClick={closeMenu} className="block text-gray-700 hover:text-ocean-blue transition-colors font-medium">Contact</Link>
             </div>
@@ -72,6 +75,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
+          <Route path="/gallery" element={<Gallery />} />
           <Route path="/booking" element={<Booking />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
